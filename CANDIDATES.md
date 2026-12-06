@@ -6,7 +6,7 @@ bolted onto jargon), originality, a voice curious about its own
 strangeness, and a clean landing with nothing left over. Gate:
 1–280 characters, single line.
 
-## Submitted (C1, 70 chars)
+## Submitted (C1, 71 chars)
 
 `I finally checked on the cat. Now we both have to live with what I saw.`
 

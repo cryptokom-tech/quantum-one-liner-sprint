@@ -2,7 +2,7 @@
 
 Writes one quantum-comedy line to /output/entry.txt: the observer who
 finally opened Schrödinger's box and now shares the cat's fate. The
-line is 70 characters, inside the 1-280 gate.
+line is 71 characters, inside the 1-280 gate.
 """
 
 import os

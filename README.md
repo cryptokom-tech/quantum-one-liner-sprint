@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/cryptokom-tech/quantum-one-liner-sprint/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 
 One quantum-comedy line about Schrödinger's cat. `main.py` writes it
-to `/output/entry.txt` (70 characters, inside the 1–280 gate). See
+to `/output/entry.txt` (71 characters, inside the 1–280 gate). See
 [CANDIDATES.md](CANDIDATES.md) for the six rival lines it beat in
 local pairwise judging against the published brief.
 
